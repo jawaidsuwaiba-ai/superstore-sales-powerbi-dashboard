@@ -14,7 +14,8 @@
 
 -Forecast future sales performance
 
-📌 Key Business Insights (UPDATED & ACCURATE)
+📌 Key Business Insights 
+
 **💰 Overall Performance Snapshot**
 
 -The business generated approximately £1.6M in total sales
